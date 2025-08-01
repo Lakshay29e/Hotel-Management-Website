@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css?family=Baloo+Bhaijaan|Ubuntu');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Ubuntu', sans-serif;
+}
+
+body{
+  background: #040a4c;
+  margin: 0 10px;
+}
+
+.payment{
+  background: #f8f8f8;
+  max-width: 360px;
+  margin: 80px auto;
+  height: auto;
+  padding: 35px;
+  padding-top: 70px;
+  border-radius: 5px;
+  position: relative;
+}
+
+.payment h2{
+  text-align: center;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  color: #0d3c61;
+}
+
+.form .label{
+  display: block;
+  color: #555555;
+  margin-bottom: 6px;
+}
+
+.input{
+  padding: 13px 0px 13px 25px;
+  width: 100%;
+  text-align: center;
+  border: 2px solid #dddddd;
+  border-radius: 5px;
+  letter-spacing: 1px;
+  word-spacing: 3px;
+  outline: none;
+  font-size: 16px;
+  color: #555555;
+}
+
+.card-grp{
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-item{
+  width: 48%;
+}
+
+.space{
+  margin-bottom: 20px;
+}
+
+.icon-relative{
+  position: relative;
+}
+
+.icon-relative .fas,
+.icon-relative .far{
+  position: absolute;
+  bottom: 12px;
+  left: 15px;
+  font-size: 20px;
+  color: #555555;
+}
+.payment-logo{
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 100px;
+  background: #f8f8f8;
+  border-radius: 50%;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+  text-align: center;
+  line-height: 85px;
+}
+
+.payment-logo:before{
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 90px;
+  height: 90px;
+  background: #2196F3;
+  border-radius: 50%;
+}
+
+.payment-logo p{
+  position: relative;
+  color: #f8f8f8;
+  font-family: 'Baloo Bhaijaan', cursive;
+  font-size: 58px;
+}
+
+
+@media screen and (max-width: 420px){
+  .card-grp{
+    flex-direction: column;
+  }
+  .card-item{
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .btn{
+    margin-top: 20px;
+  }
+}
+
+.payment-logos {
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  background-color: #13056f; 
+  padding: 10px; 
+  border-radius: 5px; 
+  margin-top: 10px; 
+}
+.payment-logo-img {
+  width: 70px; 
+  height: auto; 
+  margin: 0 10px; 
+}
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #0d3c61; 
+  margin-bottom: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.form {
+  background-color: #f8f9fa; 
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+.card.space {
+  margin-bottom: 20px;
+}
+
+.label {
+  font-size: 1rem;
+  color: #555555; 
+  margin-bottom: 10px;
+  display: block;
+}
+
+
+.form-select {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ced4da;
+  border-radius: 5px;
+  background-color: #fff; 
+  color: #495057; 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+  transition: all 0.3s ease;
+}
+
+.form-select:hover,
+.form-select:focus {
+  border-color: #0d3c61; 
+  outline: none;
+  box-shadow: 0 0 5px rgba(13, 60, 97, 0.5); 
+}
+.input,
+#paymentMethod {
+  transition: all 0.3s ease;
+}
+
+.input:hover,
+.input:focus,
+#paymentMethod:hover,
+#paymentMethod:focus {
+  border-color: #0d3c61;
+  outline: none;
+  box-shadow: 0 0 5px rgba(13, 60, 97, 0.5); 
+}
+.btn {
+  margin-top: 40px;
+  background: #063861; 
+  padding: 12px;
+  text-align: center;
+  color: #f8f8f8; 
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease; 
+}
+
+.btn:hover,
+.btn:focus {
+  background: #021523; 
+  box-shadow: 0 0 10px rgba(12, 10, 121, 0.5); 
+  outline: none;
+}
